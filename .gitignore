@@ -1,0 +1,11 @@
+/_build/
+/deps/
+/cover/
+/doc/
+/*.ez
+erl_crash.dump
+*.beam
+*.log
+
+# Phoenix assets
+/priv/static/assets/

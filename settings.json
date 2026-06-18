@@ -1,0 +1,15 @@
+{
+  "elixirls.dialyzerEnabled": true,
+  "elixirls.fetchDeps": true,
+  "elixirls.startInCmd": ["iex", "-S", "mix"],
+  "files.associations": {
+    "*.ex": "elixir",
+    "*.exs": "elixir"
+  },
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": "/bin/bash"
+    }
+  },
+  "terminal.integrated.defaultProfile.linux": "bash"
+}

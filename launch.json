@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "elixir_ls",
+      "request": "launch",
+      "name": "Debug Server",
+      "task": "iex -S mix phx.server",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
