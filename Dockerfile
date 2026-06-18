@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM hexpm/elixir:1.16.3-erlang-26.2.5-debian-bookworm-20240423-slim AS build
+FROM elixir:1.16.3-slim AS build
 
 ENV MIX_ENV=prod
 WORKDIR /app
