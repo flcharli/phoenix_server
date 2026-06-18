@@ -1,0 +1,10 @@
+.git
+.gitignore
+_build
+deps
+assets/node_modules
+assets/.cache
+cover
+doc
+*.log
+erl_crash.dump

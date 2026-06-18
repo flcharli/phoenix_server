@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: phoenix-server
+    env: docker
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY_BASE
+        generateValue: true
+      - key: PHX_HOST
+        sync: false
+      - key: PORT
+        value: 10000
