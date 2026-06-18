@@ -605,7 +605,7 @@ defmodule PhoenixServerWeb.RoomChannel do
 
             report_payload = %{
               type: "task_completion_report",
-              channel: task.source_channel,
+              channel: "LIMA",
               task_id: task.task_id,
               order_id: task.order_id,
               report_id: "TCR:" <> task.task_id,
@@ -615,7 +615,7 @@ defmodule PhoenixServerWeb.RoomChannel do
             }
 
             ReportStore.add_report(report_payload, socket.assigns.unit)
-            PhoenixServerWeb.Endpoint.broadcast!(topic_for(socket.assigns.unit, task.source_channel), "incoming", report_payload)
+            PhoenixServerWeb.Endpoint.broadcast!(topic_for(socket.assigns.unit, "LIMA"), "incoming", report_payload)
 
           {:error, :already_completed, task} ->
             push(socket, "incoming", %{
@@ -679,7 +679,7 @@ defmodule PhoenixServerWeb.RoomChannel do
 
             report_payload = %{
               type: "task_completion_report",
-              channel: completed_task.source_channel,
+              channel: "LIMA",
               task_id: completed_task.task_id,
               order_id: completed_task.order_id,
               report_id: "TCR:" <> completed_task.task_id,
@@ -689,7 +689,7 @@ defmodule PhoenixServerWeb.RoomChannel do
             }
 
             ReportStore.add_report(report_payload, socket.assigns.unit)
-            PhoenixServerWeb.Endpoint.broadcast!(topic_for(socket.assigns.unit, completed_task.source_channel), "incoming", report_payload)
+            PhoenixServerWeb.Endpoint.broadcast!(topic_for(socket.assigns.unit, "LIMA"), "incoming", report_payload)
 
           {:error, :already_completed, completed_task} ->
             push(socket, "incoming", %{
